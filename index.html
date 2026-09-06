@@ -5,7 +5,7 @@
         <title>我的足迹</title>
         <style>
             body {margin: 0; padding: 0;}
-            .normal {position:absolute;top:0;padding:2px 5px;color:black;background:#00adff;}
+            .normal {position:absolute;top:0;padding:2px 5px;color:black;background:#00adff;opacity:0.8;}
             .on {color: red;}
             html, body, .all {height: 100%}
         </style>
@@ -15,24 +15,35 @@
                 document.getElementById('old').classList.remove('on');
                 document.getElementById('amap').classList.remove('on');
                 document.getElementById('bing').classList.remove('on');
+                document.getElementById('tencent').classList.remove('on');
             }
             function oldClick() {
                 document.getElementById('earth').classList.remove('on');
                 document.getElementById('old').classList.add('on');
                 document.getElementById('amap').classList.remove('on');
                 document.getElementById('bing').classList.remove('on');
+                document.getElementById('tencent').classList.remove('on');
             }
             function amapClick() {
                 document.getElementById('earth').classList.remove('on');
                 document.getElementById('old').classList.remove('on');
                 document.getElementById('amap').classList.add('on');
                 document.getElementById('bing').classList.remove('on');
+                document.getElementById('tencent').classList.remove('on');
             }
             function bingClick() {
                 document.getElementById('earth').classList.remove('on');
                 document.getElementById('old').classList.remove('on');
                 document.getElementById('amap').classList.remove('on');
                 document.getElementById('bing').classList.add('on');
+                document.getElementById('tencent').classList.remove('on');
+            }
+            function tencentClick() {
+                document.getElementById('earth').classList.remove('on');
+                document.getElementById('old').classList.remove('on');
+                document.getElementById('amap').classList.remove('on');
+                document.getElementById('bing').classList.remove('on');
+                document.getElementById('tencent').classList.add('on');
             }
         </script>
         <script>
@@ -48,14 +59,15 @@
     <body>
         <div class="all">
             <div class="all" style="line-height: 0px;">
-                <iframe src="https://xuchunlei.top/myTrailsAMap" name="show_demo" width="100%" scrolling="auto" height="100%" frameborder="0">
+                <iframe src="https://xuchunlei.top/myTrailsTencentMaps" name="show_demo" width="100%" scrolling="auto" height="100%" frameborder="0">
                 </iframe>
             </div>
             <div>
-            <a id='earth' rel="nofollow"  class="normal" style="left:0" onclick="earthClick()" target="show_demo" href="https://xuchunlei.top/myTrailsGL">百度地球</a>
-            <a id='old' rel="nofollow" class="normal" style="left:80px;" onclick="oldClick()" target="show_demo" href="https://xuchunlei.top/myTrails">百度旧版</a>
-            <a id='amap' rel="nofollow" class="normal on" style="top: 30px;left:0" onclick="amapClick()" target="show_demo" href="https://xuchunlei.top/myTrailsAMap">高德地图</a>
+            <a id='earth' rel="nofollow"  class="normal" style="left:0;" onclick="earthClick()" target="show_demo" href="https://xuchunlei.top/myTrailsGL">百度地球</a>
+            <a id='old' rel="nofollow" class="normal" style="left:80px;" onclick="oldClick()" target="show_demo" href="https://xuchunlei.top/myTrails">百度地图</a>
+            <a id='amap' rel="nofollow" class="normal" style="top: 30px;left:0;" onclick="amapClick()" target="show_demo" href="https://xuchunlei.top/myTrailsAMap">高德地图</a>
             <a id='bing' rel="nofollow" class="normal" style="top: 30px;left:80px;" onclick="bingClick()" target="show_demo" href="https://xuchunlei.top/myTrailsBingMap">必应地图</a>
+            <a id='tencent' rel="nofollow" class="normal on" style="top: 60px;left:0;" onclick="tencentClick()" target="show_demo" href="https://xuchunlei.top/myTrailsTencentMaps">腾讯地图</a>
             </div>
         </div>
     </body>

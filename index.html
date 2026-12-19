@@ -16,6 +16,7 @@
                 document.getElementById('amap').classList.remove('on');
                 document.getElementById('bing').classList.remove('on');
                 document.getElementById('tencent').classList.remove('on');
+                document.getElementById('esri').classList.remove('on');
             }
             function oldClick() {
                 document.getElementById('earth').classList.remove('on');
@@ -23,6 +24,7 @@
                 document.getElementById('amap').classList.remove('on');
                 document.getElementById('bing').classList.remove('on');
                 document.getElementById('tencent').classList.remove('on');
+                document.getElementById('esri').classList.remove('on');
             }
             function amapClick() {
                 document.getElementById('earth').classList.remove('on');
@@ -30,6 +32,7 @@
                 document.getElementById('amap').classList.add('on');
                 document.getElementById('bing').classList.remove('on');
                 document.getElementById('tencent').classList.remove('on');
+                document.getElementById('esri').classList.remove('on');
             }
             function bingClick() {
                 document.getElementById('earth').classList.remove('on');
@@ -37,6 +40,7 @@
                 document.getElementById('amap').classList.remove('on');
                 document.getElementById('bing').classList.add('on');
                 document.getElementById('tencent').classList.remove('on');
+                document.getElementById('esri').classList.remove('on');
             }
             function tencentClick() {
                 document.getElementById('earth').classList.remove('on');
@@ -44,6 +48,15 @@
                 document.getElementById('amap').classList.remove('on');
                 document.getElementById('bing').classList.remove('on');
                 document.getElementById('tencent').classList.add('on');
+                document.getElementById('esri').classList.remove('on');
+            }
+            function esriClick() {
+                document.getElementById('earth').classList.remove('on');
+                document.getElementById('old').classList.remove('on');
+                document.getElementById('amap').classList.remove('on');
+                document.getElementById('bing').classList.remove('on');
+                document.getElementById('tencent').classList.remove('on');
+                document.getElementById('esri').classList.add('on');
             }
         </script>
         <script>
@@ -68,6 +81,7 @@
             <a id='amap' rel="nofollow" class="normal" style="top: 30px;left:0;" onclick="amapClick()" target="show_demo" href="https://xuchunlei.top/myTrailsAMap">高德地图</a>
             <a id='bing' rel="nofollow" class="normal" style="top: 30px;left:80px;" onclick="bingClick()" target="show_demo" href="https://xuchunlei.top/myTrailsBingMap">必应地图</a>
             <a id='tencent' rel="nofollow" class="normal on" style="top: 60px;left:0;" onclick="tencentClick()" target="show_demo" href="https://xuchunlei.top/myTrailsTencentMaps">腾讯地图</a>
+            <a id='esri' rel="nofollow" class="normal" style="top: 60px;left:80px;" onclick="esriClick()" target="show_demo" href="https://xuchunlei.top/myTrailsEsri">Esri</a>
             </div>
         </div>
     </body>
